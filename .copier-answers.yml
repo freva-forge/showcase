@@ -1,0 +1,12 @@
+# Changes here will be overwritten by Copier; NEVER EDIT MANUALLY
+_commit: d8b5f6b
+_src_path: gh:freva-forge/tool-template
+author_email: bergemann@dkrz.de
+author_name: Martin Bergemann
+license: mit
+maintainers: antarcticrainforest
+python_version: '3.13'
+summary: Prints its configuration, draws a map and writes a data file; can also fail,
+    sleep, eat memory or flood the log on purpose.
+title: 'Showcase: everything a Freva tool can do'
+tool_name: showcase
